@@ -53,6 +53,10 @@ Streamlit uygulamasının başlatılması:
 
 Kullanıcı tarafından yüklenen trafik işareti görüntüsü sınıflandırılarak tahmin sonucu ve modelin güven skoru gösterilir.
 
+## Canlı Uygulama
+
+[Trafik İşareti Tanıma Uygulaması](https://onder-traffic-sign-recognition.streamlit.app)
+
 ## Geliştirici
 
 Önder Coşkun
